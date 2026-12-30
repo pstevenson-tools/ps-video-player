@@ -2,7 +2,9 @@
 
 **Your own design on the browser's own `<video>`**, or on a jPlayer you already have. Chapters, playlists, captions and eight looks. Nothing else to install.
 
-[Set one up without code](https://app.p-stevenson.com/dev-tools/video-player/) · [Download](https://app.p-stevenson.com/dev-tools/video-player/#download) · [Examples](examples) · [All options](#all-options)
+**▶ [Use it live in your browser](https://app.p-stevenson.com/dev-tools/video-player/)** on app.p-stevenson.com. No sign-up, and nothing to install.
+
+[Download](https://app.p-stevenson.com/dev-tools/video-player/#download) · [Examples](examples) · [All options](#all-options)
 
 ![A video with an orange play button, a dark bar under it and a list of four chapters](screenshots/basic.jpg)
 
