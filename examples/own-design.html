@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A design of your own | ps-video-player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>A design of your own</h1>
+<p>Start from a finished look, then change what you like. <a href="index.html">All examples</a></p>
+<!-- code -->
+<video id="film" src="files/sintel.mp4" poster="files/sintel.jpg" preload="metadata" controls></video>
+<script src="../dist/ps-video-player.min.js"></script>
+<script>
+const player = PSVideoPlayer.skinVideo('#film', {
+  look: 'paper',
+  title: 'Sintel',
+  color: '#1f5f4a',
+  panel: '#eef3ea',
+  borderColor: '#b9c9b4',
+  goText: 'Watch the film',
+  goAt: 'bottom',
+  controls: 'play time gap rate sound full',
+});
+</script>
+<!-- /code -->
+<p>The films are trailers by the Blender Foundation, shared under <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0</a>. <a href="files/CREDITS.md">Film credits</a></p>
+</main>
+</body>
+</html>

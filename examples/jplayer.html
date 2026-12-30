@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>On a jPlayer | ps-video-player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>On a jPlayer</h1>
+<p>Your jQuery, your jPlayer and your playlist stay as they are. <a href="index.html">All examples</a></p>
+<!-- code -->
+<div id="jp_container_1">
+  <div id="jquery_jplayer_1"></div>
+  <div class="jp-gui"><button class="jp-play">play</button></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jplayer@2.9.2/dist/jplayer/jquery.jplayer.min.js"></script>
+<script src="../dist/ps-video-player.min.js"></script>
+<script>
+$('#jquery_jplayer_1').on($.jPlayer.event.ready, function () {
+  $(this).jPlayer('setMedia', { title: 'Big Buck Bunny', m4v: 'files/big-buck-bunny.mp4', poster: 'files/big-buck-bunny.jpg' });
+  window.player = PSVideoPlayer.skinJPlayer(this, { color: '#ff7a1a', title: 'Big Buck Bunny' });
+});
+
+$('#jquery_jplayer_1').jPlayer({ supplied: 'm4v', solution: 'html', size: { width: '100%', height: 'auto' } });
+</script>
+<!-- /code -->
+<p>The films are trailers by the Blender Foundation, shared under <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0</a>. <a href="files/CREDITS.md">Film credits</a></p>
+</main>
+</body>
+</html>

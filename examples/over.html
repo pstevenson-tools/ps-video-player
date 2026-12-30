@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buttons on the picture | ps-video-player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Buttons on the picture</h1>
+<p>They step aside while it plays, and come back when somebody moves the mouse, taps or presses a key. <a href="index.html">All examples</a></p>
+<!-- code -->
+<video id="film" src="files/big-buck-bunny.mp4" poster="files/big-buck-bunny.jpg" preload="metadata" controls></video>
+<script src="../dist/ps-video-player.min.js"></script>
+<script>
+const player = PSVideoPlayer.skinVideo('#film', { title: 'Big Buck Bunny', bar: 'over', barStyle: 'float' });
+</script>
+<!-- /code -->
+<p>The films are trailers by the Blender Foundation, shared under <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0</a>. <a href="files/CREDITS.md">Film credits</a></p>
+</main>
+</body>
+</html>

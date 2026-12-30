@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A picture on every chapter | ps-video-player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>A picture on every chapter</h1>
+<p>The player draws them from your video by itself. <a href="index.html">All examples</a></p>
+<!-- code -->
+<video id="film" src="files/big-buck-bunny.mp4" poster="files/big-buck-bunny.jpg" preload="metadata" controls></video>
+<script src="../dist/ps-video-player.min.js"></script>
+<script>
+const player = PSVideoPlayer.skinVideo('#film', {
+  look: 'cinema',
+  title: 'Big Buck Bunny',
+  chapters: '0:05 The big tree\n0:10 One big rabbit\n0:14 Three rodents\n0:20 One giant payback',
+});
+</script>
+<!-- /code -->
+<p>The films are trailers by the Blender Foundation, shared under <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0</a>. <a href="files/CREDITS.md">Film credits</a></p>
+</main>
+</body>
+</html>

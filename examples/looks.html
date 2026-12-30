@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The eight looks | ps-video-player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>The eight looks</h1>
+<p>Pick one. Each is a starting point, and every setting can be changed. <a href="index.html">All examples</a></p>
+<!-- code -->
+<div class="row" id="names"></div>
+<video id="film" preload="metadata" controls></video>
+<script src="../dist/ps-video-player.min.js"></script>
+<script>
+let player;
+function show(look) {
+  player?.stop();
+  player = PSVideoPlayer.skinVideo('#film', {
+    look,
+    tab: look === 'bare' ? 'chapters' : 'playlist',
+    playlist: [
+      { src: 'files/big-buck-bunny.mp4', title: 'Big Buck Bunny', poster: 'files/big-buck-bunny.jpg', length: '0:33', chapters: '0:05 The big tree\n0:10 One big rabbit\n0:14 Three rodents\n0:20 One giant payback' },
+      { src: 'files/sintel.mp4', title: 'Sintel', poster: 'files/sintel.jpg' },
+    ],
+  });
+  for (const b of document.querySelectorAll('#names button')) b.setAttribute('aria-pressed', b.textContent === look);
+}
+for (const look of Object.keys(PSVideoPlayer.playerLooks)) {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.textContent = look;
+  b.addEventListener('click', () => show(look));
+  document.querySelector('#names').append(b);
+}
+show(location.hash.slice(1) || 'classic');
+</script>
+<!-- /code -->
+<p>The films are trailers by the Blender Foundation, shared under <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0</a>. <a href="files/CREDITS.md">Film credits</a></p>
+</main>
+</body>
+</html>
